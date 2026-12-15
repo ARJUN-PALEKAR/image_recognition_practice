@@ -2,9 +2,9 @@
 
 import cv2
 
-face_cascade = cv2.CascadeClassifier(r"face detection code practice\haarcascade_frontalface_default.xml")
-smile_cascade = cv2.CascadeClassifier(r"face detection code practice\haarcascade_smile.xml")
-eye_cascade = cv2.CascadeClassifier(r"face detection code practice\haarcascade_eye.xml")
+face_cascade = cv2.CascadeClassifier(r"haarcascade_frontalface_default.xml")
+smile_cascade = cv2.CascadeClassifier(r"haarcascade_smile.xml")
+eye_cascade = cv2.CascadeClassifier(r"haarcascade_eye.xml")
 
 camera = cv2.VideoCapture(0)
 
